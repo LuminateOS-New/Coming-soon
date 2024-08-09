@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Satoshi:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@latest/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Satoshi', sans-serif;
+        }
+        .logo {
+            width: 150px;
+            height: auto;
+            margin: 0;
+            padding-bottom: 15px;
+        }
+        .container {
+            scale: 1.5;
+        }
+        @media (max-width: 640px) {
+            .container {
+                scale: 1;
+            }
+        }
+        .icon {
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+            align-self: center;
+        }
+        .icon_ig {
+            width: 20px;
+            height: 20px;
+            margin-right: 8px;
+            align-self: center;
+        }
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            text-decoration: none;
+            color: #4B5563;
+            transition: color 0.3s;
+        }
+        .social-link:hover {
+            color: #1F2937;
+        }
+        .gradient {
+            background: linear-gradient(10deg, #dd6eff 0%, #ca1aff 100%);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center h-screen bg-white">
+    <div class="text-left">
+        <div class="container">
+            <img src="logo.png" alt="Luminate Logo" class="logo mb-4">
+            <p class="text-lg">Hey, our website is currently <span class="font-bold">under <br> construction.</span> Would you like to check out our <br> social media channels in the meantime?</p>
+            <div class="mt-6 flex gap-4">
+                <a href="https://dsc.gg/luminateos" class="px-4 py-2 text-white gradient">Join us on Discord</a>
+                <a href="https://instagram.com/luminateos" class="social-link"><img src="ig.svg" class="icon_ig" alt="Instagram"></a>
+                <a href="https://x.com/LuminateOS" class="social-link"><img src="x.svg" class="icon" alt="X"></a>
+                <a href="https://tiktok.com/@luminate" class="social-link"><img src="tiktok.svg" class="icon" alt="Tiktok"></a>
+                <a href="https://youtube.com/@luminateos" class="social-link"><img src="yt.svg" class="icon" alt="Youtube"></a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
